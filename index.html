@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0d13" />
+    <meta
+      name="description"
+      content="Portfólio de Davi Bandeira, DevBandeira: jogos publicados na Steam, projetos em desenvolvimento, cursos e criação independente."
+    />
+    <title>Davi Bandeira — Portfólio de Jogos</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d13'/%3E%3Cpath d='M14 18h36v10H14z' fill='%23b7ffdf'/%3E%3Cpath d='M14 31h15v17H14zM33 31h17v17H33z' fill='%23151922'/%3E%3Cpath d='M20 36h7v7h-7z' fill='%23b7ffdf' opacity='.9'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <div class="parallax" aria-hidden="true" data-parallax>
+      <div
+        class="parallax__layer parallax__layer--bg"
+        data-parallax-layer
+        data-speed="0.18"
+        style="--img: url('./assets/parallax-bg.jpg'); --size: cover;"
+      ></div>
+      <div class="parallax__grain"></div>
+    </div>
+
+    <header class="topbar" id="top">
+      <div class="container topbar__inner">
+        <a class="brand" href="#top" data-scroll-to-top aria-label="Davi Bandeira, início">
+          <span class="brand__text">Davi Bandeira</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="nav__toggleLines" aria-hidden="true"></span>
+            <span class="sr-only">Abrir menu</span>
+          </button>
+
+          <div class="nav__links" id="nav-links" data-nav-links>
+            <a href="#jogos">Jogos</a>
+            <a href="#perfil">Perfil</a>
+            <a class="btn btn--sm btn--primary" href="#contato">Contato</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__copy reveal">
+            <span class="pill">DevBandeira • Tiny Loom Studio</span>
+            <h1>Desenvolvo jogos independentes com foco em sistemas, sobrevivência e mundos procedurais.</h1>
+            <p class="hero__lead">
+              Muito prazer, me chamo Davi! Crio jogos independentes, publico projetos na Steam,
+              ensino desenvolvimento de jogos na Udemy, crio tutoriais e mostro o making of dos meus jogos no YouTube, tudo focado em Godot!
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#jogos">Ver meus jogos</a>
+              <a class="btn btn--ghost" href="https://www.youtube.com/@TinyLoomStudio" target="_blank" rel="noreferrer noopener">
+                Tiny Loom Studio
+              </a>
+            </div>
+
+            <ul class="hero__stats" aria-label="Resumo do portfólio">
+              <li>
+                <strong>Steam</strong>
+                <span>2 jogos publicados</span>
+              </li>
+              <li>
+                <strong>Em produção</strong>
+                <span>2 novos projetos</span>
+              </li>
+              <li>
+                <strong>Além do código</strong>
+                <span>Design, ensino e comunidade</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="card mediaCard reveal" aria-label="Painel do criador">
+            <div class="card__top">
+              <div class="mediaCard__frame creator-frame" role="img" aria-label="Composição visual inspirada em Windowed Realms">
+                <div class="island island--one"></div>
+                <div class="island island--two"></div>
+                <div class="island island--three"></div>
+                <div class="village">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+            <div class="card__bottom mediaCard__meta">
+              <strong>Foco atual</strong>
+              <span class="muted">Simulador de colônias, roguelike, sistemas procedurais, base building etc.</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container channel-row reveal" aria-label="Perfis externos">
+          <a class="panel__link" href="https://www.udemy.com/user/davi-bandeira-2/" target="_blank" rel="noreferrer noopener">
+            <span>Udemy</span>
+            <span class="muted">Cursos e didática</span>
+          </a>
+          <a class="panel__link" href="https://www.linkedin.com/in/davi-bandeira-056055200/" target="_blank" rel="noreferrer noopener">
+            <span>LinkedIn</span>
+            <span class="muted">Contato profissional</span>
+          </a>
+          <a class="panel__link" href="https://www.youtube.com/@TinyLoomStudio" target="_blank" rel="noreferrer noopener">
+            <span>YouTube</span>
+            <span class="muted">Tiny Loom Studio</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="jogos" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="page__kicker">Projetos</span>
+            <h2>Jogos publicados e em desenvolvimento</h2>
+            <p class="muted">
+              Jogos com página, escopo, planejamento e produção independente.
+            </p>
+          </div>
+
+          <div class="tabs project-tabs reveal" role="tablist" aria-label="Filtrar jogos">
+            <button class="tab" type="button" data-filter="all" aria-selected="true">Todos</button>
+            <button class="tab" type="button" data-filter="published" aria-selected="false">Publicados</button>
+            <button class="tab" type="button" data-filter="development" aria-selected="false">Em desenvolvimento</button>
+          </div>
+
+          <div class="project-list">
+            <article class="item project-item reveal" data-project="published">
+              <div class="thumb thumb--stranded" data-asset="stranded" aria-hidden="true"></div>
+              <div class="meta">
+                <div class="meta__top">
+                  <span class="badge badge--accent">Publicado</span>
+                  <span class="badge">Action roguelike</span>
+                  <span class="badge">2024</span>
+                </div>
+                <h3>Stranded</h3>
+                <p>
+                  Comece do zero, coletando recursos, construindo bases, melhorando equipamentos e enfrentando hordas de inimigos.
+                </p>
+                <a class="inlineLink" href="https://store.steampowered.com/app/2636410/Stranded/" target="_blank" rel="noreferrer noopener">
+                  Ver na Steam
+                </a>
+              </div>
+            </article>
+
+            <article class="item project-item reveal" data-project="published">
+              <div class="thumb thumb--work" data-asset="work" aria-hidden="true"></div>
+              <div class="meta">
+                <div class="meta__top">
+                  <span class="badge badge--accent">Publicado</span>
+                  <span class="badge">Casual / idle</span>
+                  <span class="badge">2024</span>
+                </div>
+                <h3>Work Adventure</h3>
+                <p>
+                  Um jogo para ficar no canto da tela: construção, coleção de criaturas, combate e progressão leve.
+                </p>
+                <a class="inlineLink" href="https://store.steampowered.com/app/3168390/Work_Adventure/" target="_blank" rel="noreferrer noopener">
+                  Ver na Steam
+                </a>
+              </div>
+            </article>
+
+            <article class="item project-item reveal" data-project="development">
+              <div class="thumb thumb--nomads" data-asset="nomads" aria-hidden="true"></div>
+              <div class="meta">
+                <div class="meta__top">
+                  <span class="badge badge--accent">Em desenvolvimento</span>
+                  <span class="badge">Turn-based roguelike</span>
+                </div>
+                <h3>Nomads Descent: Last Stand</h3>
+                <p>
+                  Dungeons procedurais, classes, habilidades e decisões táticas.
+                </p>
+                <a class="inlineLink" href="https://store.steampowered.com/app/3594560/Nomads_Descent_Last_Stand/" target="_blank" rel="noreferrer noopener">
+                  Ver na Steam
+                </a>
+              </div>
+            </article>
+
+            <article class="item project-item reveal project-item--featured" data-project="development">
+              <div class="thumb thumb--windowed" data-asset="windowed" aria-hidden="true"></div>
+              <div class="meta">
+                <div class="meta__top">
+                  <span class="badge badge--accent">Em desenvolvimento</span>
+                  <span class="badge">Simulador de colônias</span>
+                </div>
+                <h3>Windowed Realms</h3>
+                <p>
+                  Construção de vilas, exploração de ilhas, conflitos entre criaturas, gerenciamento de unidades.
+                </p>
+                <a class="inlineLink" href="https://store.steampowered.com/app/4281800/Windowed_Realms/" target="_blank" rel="noreferrer noopener">
+                  Ver na Steam
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="perfil" class="section section--tight">
+        <div class="container footerCard reveal">
+          <div>
+            <span class="page__kicker">Perfil</span>
+            <h2>Desenvolvedor solo/indie.</h2>
+            <p class="muted">
+              Além de programar, eu lido com a página da Steam, texto de divulgação, vídeo,
+              comunidade, atualização e a parte educativa.
+            </p>
+            <div class="footerCard__buttons">
+              <a class="btn btn--primary" href="https://www.linkedin.com/in/davi-bandeira-056055200/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+              <a class="btn btn--ghost" href="https://www.udemy.com/user/davi-bandeira-2/" target="_blank" rel="noreferrer noopener">Udemy</a>
+            </div>
+          </div>
+
+          <div class="mini profile-mini">
+            <div class="profile-photo" data-asset="portrait" role="img" aria-label="Retrato de Davi Bandeira"></div>
+            <div class="mini__row">
+              <span>Nome</span>
+              <strong>Davi Bandeira</strong>
+            </div>
+            <div class="mini__row">
+              <span>Também como</span>
+              <strong>DevBandeira</strong>
+            </div>
+            <div class="mini__row">
+              <span>Studio/canal</span>
+              <strong>Tiny Loom Studio</strong>
+            </div>
+            <div class="mini__row">
+              <span>Foco</span>
+              <strong>Jogos 2D, sistemas e simulação</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section">
+        <div class="container cta reveal">
+          <div class="cta__copy">
+            <h2>Quer conversar sobre um projeto, mentoria ou parceria?</h2>
+            <p class="muted">
+              Entra em contato comigo pelo LinkedIn!
+            </p>
+          </div>
+          <div class="cta__actions">
+            <a
+              class="btn btn--primary"
+              href="https://www.linkedin.com/in/davi-bandeira-056055200/"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Chamar no LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <button class="link" type="button" data-scroll-to-top>Voltar ao topo</button>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
