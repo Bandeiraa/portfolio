@@ -567,6 +567,14 @@ h3 {
   border-radius: var(--radius2);
 }
 
+.channel-row--bare {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+
 .panel__link {
   display: flex;
   flex-direction: column;
